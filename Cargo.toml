@@ -1,0 +1,7 @@
+[workspace]
+members = [
+  "programs/lotto_vault"
+]
+
+[profile.release]
+overflow-checks = true

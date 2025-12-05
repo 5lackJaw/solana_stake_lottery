@@ -1,0 +1,88 @@
+# =========================
+# Node / Next.js
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.next/
+out/
+dist/
+.env
+.env.local
+.env.*.local
+
+# Static build output
+apps/web/.next/
+apps/web/out/
+
+# =========================
+# Rust / Anchor
+# =========================
+target/
+*.so
+*.dylib
+*.rlib
+*.wasm
+
+# BPF build
+**/target/
+programs/**/target/
+.solana/
+
+# Cargo locks (optional to track — recommended to ignore for now during development)
+Cargo.lock
+
+# Anchor build artifacts
+**/Anchor.toml.backup
+.anchor/
+.anchor-build/
+deployments/
+
+# =========================
+# Solana Keypairs (IMPORTANT)
+# NEVER commit private keys
+# =========================
+*.json
+id.json
+**/*keypair.json
+**/*.json.key
+tests/**/*.json
+tests/**/keypairs/
+
+# =========================
+# Logs / Dumps
+# =========================
+*.log
+logs/
+dump.rdb
+
+# =========================
+# OS / Editor files
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Generated Frontend Assets
+# =========================
+public/assets/generated/
+
+
+# Solana validator ledger
+test-ledger/
+.solana/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+
+# Rust / Anchor
+target/
+programs/**/target/

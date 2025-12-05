@@ -1,0 +1,15 @@
+[workspace]
+members = ["programs/lotto_vault"]
+
+[programs.localnet]
+lotto_vault = "GCN4sh9U7noVtX2TyckS8JQa61foeTmnF4AdxURPM3MH"
+
+[provider]
+cluster = "localnet"
+wallet = "~/.config/solana/id.json"
+
+[registry]
+url = "https://api.devnet.solana.com"
+
+[scripts]
+test = "node -r ts-node/register tests/lotto_vault.ts"
